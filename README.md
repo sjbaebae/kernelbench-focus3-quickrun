@@ -36,6 +36,7 @@ Task files:
 - `benchmarks/kernelbench_focus3/mlp_small.py`
 - `benchmarks/kernelbench_focus3/mingpt_causal_attention_small.py`
 - `benchmarks/kernelbench_focus3/layernorm_small.py`
+- `benchmarks/kernelbench_focus3/baseline_energy_h100.json`
 
 Each task file is also the baseline reference implementation. Other harnesses can consume these baselines directly without using the GEPA runner in this repo.
 
@@ -101,6 +102,10 @@ Track model performance and energy over time using the run artifacts:
 - W&B, if `WANDB_API_KEY` is set
 
 The energy baseline matters. The scorer records both baseline and candidate joules so you can inspect whether the model is improving absolute candidate energy or just changing latency with no real energy win.
+
+Measured H100 baseline reference values for the three train tasks are checked into:
+
+- `benchmarks/kernelbench_focus3/baseline_energy_h100.json`
 
 ## Notes
 
